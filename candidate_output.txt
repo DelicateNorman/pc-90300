@@ -1,0 +1,1 @@
+[PASS] State-family check (n=2, count=3): max_tr_err=0.00e+00, min_eig=2.44e-02, max_|Tr(rho C)|=0.375000

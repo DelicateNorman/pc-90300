@@ -1,0 +1,9 @@
+Even binary spaces L=8: 29212 max weight-four counts by rank {0: 14, 2: 22, 4: 38, 6: 70}
+Occupation contractions: 147 wrong ket convention rejected: 144
+Quartic rotation tests: 16 max residual 3.6e-14
+Adaptive 2-round paths incl. both signs: 1920 min KL gaps 0.0579, 0.0342
+Vacuum/two-flip obstruction: r=2..12 verified
+Twirl: 256 effects complete, total charge 12
+Assigned targets respecting k-qubit limit: 687436
+Small-state file: one base and two signed extensions verified
+Gaussian energy identities: 50 bilinear/occupied visibility: 4480 11520
